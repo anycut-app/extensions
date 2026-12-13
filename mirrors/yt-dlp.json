@@ -1,25 +1,25 @@
 {
-  "version": "2026.12.06",
-  "upstream": "https://github.com/yt-dlp/yt-dlp/releases/tag/2026.12.06",
-  "mirrored": "2026-12-06T13:54:42.778Z",
+  "version": "2026.12.12",
+  "upstream": "https://github.com/yt-dlp/yt-dlp/releases/tag/2026.12.12",
+  "mirrored": "2026-12-13T19:28:50.345Z",
   "files": {
     "win32-x64": {
       "name": "yt-dlp.exe",
-      "url": "https://github.com/anycut-app/extensions/releases/download/yt-dlp-2026.12.06/yt-dlp.exe",
-      "sha256": "ac8abef21e2c2a6a341cff7969b05497aad40390b22beb5ab1bd1cdcf8792df5",
-      "size": 23634477
+      "url": "https://github.com/anycut-app/extensions/releases/download/yt-dlp-2026.12.12/yt-dlp.exe",
+      "sha256": "4ecf269cf8d492df9a1e5c8b52658a2b531bb18cb7739045229707fa3d8c76b6",
+      "size": 23676803
     },
     "darwin": {
       "name": "yt-dlp_macos",
-      "url": "https://github.com/anycut-app/extensions/releases/download/yt-dlp-2026.12.06/yt-dlp_macos",
-      "sha256": "4cc85940e10e5d7f8705d1461dba87fda6d9f703fc3ea3de978349c4492c1417",
-      "size": 37491008
+      "url": "https://github.com/anycut-app/extensions/releases/download/yt-dlp-2026.12.12/yt-dlp_macos",
+      "sha256": "1f5896e8d8f6a29c97ce1b9831923284cbe852d086a52b9d7286065e5bbed619",
+      "size": 37929376
     },
     "linux-x64": {
       "name": "yt-dlp_linux",
-      "url": "https://github.com/anycut-app/extensions/releases/download/yt-dlp-2026.12.06/yt-dlp_linux",
-      "sha256": "babeaad74de6d6457ea026b3934fff8de57e0d65a353d93895957af07c427046",
-      "size": 41146552
+      "url": "https://github.com/anycut-app/extensions/releases/download/yt-dlp-2026.12.12/yt-dlp_linux",
+      "sha256": "57fb976d662123be366065e364f0f4a8924007c2988c7b1ca3b309201333cc7a",
+      "size": 41443808
     }
   }
 }
